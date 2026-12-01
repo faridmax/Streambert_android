@@ -13,12 +13,26 @@ même interface sombre, mêmes rubriques (Accueil, Recherche, Bibliothèque, Par
 
 Captures faites sur un OnePlus Nord (Android 12).
 
-| Accueil | Fiche anime | Épisodes |
+### Films et séries (TMDB)
+
+| Accueil | Fiche film | Fiche série |
 |:---:|:---:|:---:|
-| ![Accueil](docs/screenshots/01-accueil.png) | ![Fiche anime](docs/screenshots/02-fiche-anime.png) | ![Épisodes](docs/screenshots/03-episodes.png) |
+| ![Accueil](docs/screenshots/11-accueil-films.png) | ![Fiche film](docs/screenshots/12-fiche-film.png) | ![Fiche série](docs/screenshots/13-fiche-serie.png) |
+| **Où regarder, saisons et épisodes** | **Recherche** | |
+| ![Épisodes série](docs/screenshots/14-episodes-serie.png) | ![Recherche séries](docs/screenshots/15-recherche-series.png) | |
+
+### Animes (AniList, sans clé)
+
+| Accueil sans clé TMDB | Fiche anime | Épisodes |
+|:---:|:---:|:---:|
+| ![Accueil sans clé](docs/screenshots/01-accueil.png) | ![Fiche anime](docs/screenshots/02-fiche-anime.png) | ![Épisodes](docs/screenshots/03-episodes.png) |
 | **Menu d'un épisode** | **Lecture depuis une URL** | **Recherche** |
 | ![Menu épisode](docs/screenshots/04-menu-episode.png) | ![URL](docs/screenshots/05-lecture-url.png) | ![Recherche](docs/screenshots/07-recherche.png) |
-| **Ma liste** | **Historique** | **Paramètres** |
+
+### Bibliothèque et paramètres
+
+| Ma liste | Historique | Paramètres |
+|:---:|:---:|:---:|
 | ![Ma liste](docs/screenshots/08-ma-liste.png) | ![Historique](docs/screenshots/09-historique.png) | ![Paramètres](docs/screenshots/10-parametres.png) |
 
 **Lecteur** (paysage, reprise automatique, sous-titres) :
