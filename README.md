@@ -1,5 +1,13 @@
 # Streambert Android
 
+## 📥 Télécharger
+
+**[⬇️ Télécharger l'APK (Streambert-android.apk)](https://github.com/faridmax/Streambert_android/releases/latest/download/Streambert-android.apk)**
+· [toutes les versions](https://github.com/faridmax/Streambert_android/releases)
+
+Ouvre le fichier sur ton téléphone et autorise l'installation depuis cette source si Android le demande
+(Android 8.0 minimum). APK de test signé avec une clé de débogage.
+
 Application Android (Kotlin + Jetpack Compose) inspirée de l'application de bureau **Streambert** :
 même interface sombre, mêmes rubriques (Accueil, Recherche, Bibliothèque, Paramètres), même logique de
 « Continuer à regarder », de liste, d'historique et de suivi des épisodes.
